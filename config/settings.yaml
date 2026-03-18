@@ -1,0 +1,32 @@
+data:
+  source: yfinance
+  ticker: BTC-USD
+  interval: 1d
+  start: "2020-01-01"
+
+hmm:
+  n_states: 3
+  covariance_type: diag
+  n_iter: 200
+
+features:
+  real_vol_window: 14
+  trend_window: 6
+  volume_ma_window: 20
+
+circuit_breaker:
+  vol_threshold_sigma: 3.0
+  lookback_periods: 72
+  cooldown_hours: 24
+  half_lev_hours: 24
+
+backtest:
+  funding_cost_daily: 0.0001
+  max_drawdown_budget: 0.35
+
+regime_scalars:
+  bull_high_conf: 1.00
+  bull_low_conf: 0.75
+  consolidation: 0.25
+  bear: 0.00
+  max_leverage: 1.5  # capped at 1.5x until system proves itself

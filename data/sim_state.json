@@ -1,0 +1,11 @@
+{
+  "initial_capital": 40000.0,
+  "cash": 0.0,
+  "btc_qty": 0.537761953748403,
+  "entry_price": 73952.55,
+  "peak_equity": 40232.027745263316,
+  "stoploss_flat_until": null,
+  "last_run": "2026-03-18T00:00:41.738828+00:00",
+  "run_count": 29,
+  "trades": []
+}
