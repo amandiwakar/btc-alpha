@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-03-18T00:00:41.738828+00:00",
+  "last_run": "2026-03-19T12:00:44.590482+00:00",
   "last_regime": "bull",
   "last_leverage": 1.0,
-  "last_confidence": 0.99975171967369,
+  "last_confidence": 0.997638583996429,
   "peak_equity_usd": 40232.027745263316,
   "stoploss_flat_until": null,
-  "run_count": 29
+  "run_count": 38
 }
