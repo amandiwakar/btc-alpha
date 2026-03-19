@@ -1,0 +1,26 @@
+{
+  "regime_changed_at": "2026-03-18T14:48:54.801225+00:00",
+  "session_peak": 71673.9705,
+  "last_price": 69273.87700000001,
+  "last_check": "2026-03-19T13:30:05.914233+00:00",
+  "last_regime": "bull",
+  "last_level": "alert",
+  "last_drawdown_pct": 0.0335,
+  "checks_since_reset": 44,
+  "alerts": [
+    {
+      "time": "2026-03-19T13:01:25.221386+00:00",
+      "price": 69298.59950000001,
+      "peak": 71673.9705,
+      "drawdown_pct": 0.0331,
+      "level": "alert"
+    },
+    {
+      "time": "2026-03-19T13:30:05.914254+00:00",
+      "price": 69273.87700000001,
+      "peak": 71673.9705,
+      "drawdown_pct": 0.0335,
+      "level": "alert"
+    }
+  ]
+}
